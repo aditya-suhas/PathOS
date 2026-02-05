@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/bin/sleep:*)",
+      "Bash(curl:*)",
+      "Bash(python3 -m venv:*)",
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m uvicorn:*)",
+      "WebSearch",
+      "Bash(npm view:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run setup:supermemory:*)",
+      "Bash(npx tsx:*)",
+      "Bash(npm search:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run build:*)",
+      "Bash(pkill:*)",
+      "Bash(lsof:*)"
+    ]
+  }
+}
